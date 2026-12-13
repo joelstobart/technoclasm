@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://technoclasm.com/sitemap-index.xml
