@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="298864a5-58cf-46e1-99d8-6cdfdc8bdc9f" name="Changes" comment="Fix the header" />
+    <list default="true" id="298864a5-58cf-46e1-99d8-6cdfdc8bdc9f" name="Changes" comment="Remove Gatsby leftovers, pin Node 24">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/netlify.toml" beforeDir="false" afterPath="$PROJECT_DIR$/netlify.toml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -224,7 +227,7 @@
       <workItem from="1758226202192" duration="318000" />
       <workItem from="1759350649981" duration="13000" />
       <workItem from="1775681354055" duration="594000" />
-      <workItem from="1797197346770" duration="2896000" />
+      <workItem from="1797197346770" duration="3670000" />
     </task>
     <task id="LOCAL-00001" summary="Early commit">
       <created>1634936601118</created>
@@ -555,7 +558,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797200329890</updated>
     </task>
-    <option name="localTasksCounter" value="47" />
+    <task id="LOCAL-00047" summary="Remove Gatsby leftovers, pin Node 24">
+      <option name="closed" value="true" />
+      <created>1797200611679</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1797200611679</updated>
+    </task>
+    <option name="localTasksCounter" value="48" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -577,7 +588,6 @@
     <ignored-roots>
       <path value="$PROJECT_DIR$/site" />
     </ignored-roots>
-    <MESSAGE value="Change" />
     <MESSAGE value="Netlify plugin" />
     <MESSAGE value="Adding in font-display swap" />
     <MESSAGE value="Adding a robots file" />
@@ -602,6 +612,7 @@
     <MESSAGE value="Update versions" />
     <MESSAGE value="Update to Astro" />
     <MESSAGE value="Fix the header" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fix the header" />
+    <MESSAGE value="Remove Gatsby leftovers, pin Node 24" />
+    <option name="LAST_COMMIT_MESSAGE" value="Remove Gatsby leftovers, pin Node 24" />
   </component>
 </project>
