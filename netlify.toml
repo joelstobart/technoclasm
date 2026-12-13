@@ -1,2 +1,23 @@
-[context.production]
-environment = { AWS_LAMBDA_JS_RUNTIME = 'nodejs22.x', NODE_VERSION = '22'}
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+# The GDS service design page was a duplicate of the home page.
+# Its content now lives on /service-design.
+[[redirects]]
+  from = "/gds-service-design"
+  to = "/service-design"
+  status = 301
+
+[[redirects]]
+  from = "/gds-service-design/"
+  to = "/service-design"
+  status = 301
+
+[[headers]]
+  for = "/_astro/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

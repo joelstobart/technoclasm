@@ -5,8 +5,78 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="298864a5-58cf-46e1-99d8-6cdfdc8bdc9f" name="Changes" comment="Update versions">
+      <change afterPath="$PROJECT_DIR$/.astro/dev.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.astro/settings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.astro/types.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/astro.config.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/fonts/Quicksand-Medium.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/t.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/robots.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/icons/architecture.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/icons/development.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/icons/establishment.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/icons/reproduction.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/images/flower_yellow.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/assets/images/flowers.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/Approach.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/Banner.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/Contact.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/Facts.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/Footer.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/Header.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/Offers.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/Section.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/layouts/Layout.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/404.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/digital-transformation.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/index.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/modern-slavery.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/pages/service-design.astro" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/site.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/styles/global.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gatsby-browser.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gatsby-config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gatsby-node.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gatsby-ssr.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/netlify.toml" beforeDir="false" afterPath="$PROJECT_DIR$/netlify.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/footer.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/header.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/layout.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/layout.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/planticon.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/seo.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/fonts/Quicksand-Medium.woff" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/94078766ADFC61B0.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/architecture.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/cogs.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/cogs.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/development.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/dry.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/dry.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/establishment.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/exeter_quay_circle.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/exeter_quay_circle.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/flower_yellow.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/flower_yellow.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/flowers.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/flowers.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/reproduction-old.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/reproduction.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/t.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/images/viaduct.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/404.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/digital-transformation.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/gds-service-design.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/modern-slavery.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/pages/service-design.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/robots.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/header.css" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -71,6 +141,65 @@
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.2024641713647815" />
+      <entry key="MS500" value="2.718760825835427" />
+      <entry key="S2" value="5.45004190041827" />
+      <entry key="S5" value="9.4358693613724" />
+      <entry key="S10" value="13.080983234434703" />
+      <entry key="S30" value="18.188647645613717" />
+      <entry key="S60" value="21.711303157527237" />
+      <entry key="M2" value="25.00331758273086" />
+      <entry key="M5" value="29.18840212853192" />
+      <entry key="M10" value="32.48458108285562" />
+      <entry key="M15" value="34.15576534601558" />
+      <entry key="M30" value="36.27744534838396" />
+      <entry key="H1" value="37.55238760669084" />
+      <entry key="H2" value="38.25301970365707" />
+      <entry key="H4" value="38.62050450848992" />
+      <entry key="D1" value="38.935898056489314" />
+      <entry key="W1" value="38.99082144993883" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.1616958824880026" />
+      <entry key="MS500" value="2.700827545800683" />
+      <entry key="S2" value="5.441315678856278" />
+      <entry key="S5" value="9.430165332404629" />
+      <entry key="S10" value="13.07717831423016" />
+      <entry key="S30" value="18.186911468145624" />
+      <entry key="S60" value="21.71024812537011" />
+      <entry key="M2" value="25.002696115791093" />
+      <entry key="M5" value="29.188095023012288" />
+      <entry key="M10" value="32.484400405262434" />
+      <entry key="M15" value="34.15563529992482" />
+      <entry key="M30" value="36.2773741169852" />
+      <entry key="H1" value="37.55235010284116" />
+      <entry key="H2" value="38.253000430061775" />
+      <entry key="H4" value="38.620494734525046" />
+      <entry key="D1" value="38.935896407844034" />
+      <entry key="W1" value="38.99082121392879" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -88,15 +217,19 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "WebServerToolWindowFactoryState": "false",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "/Users/joelstobart/WebstormProjects/technoclasm",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "prettierjs.PrettierConfiguration.Package": "/Users/joelstobart/WebstormProjects/technoclasm/node_modules/prettier",
-    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -105,15 +238,15 @@
       <recent name="$PROJECT_DIR$/src/pages" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
       <recent name="$PROJECT_DIR$/src/images" />
       <recent name="$PROJECT_DIR$/src" />
-      <recent name="$PROJECT_DIR$" />
     </key>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-9c94529fcfe0-JavaScript-WS-252.26199.162" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-WS-263.8311.213" />
       </set>
     </attachedChunks>
   </component>
@@ -160,7 +293,10 @@
       <workItem from="1747771386756" duration="663000" />
       <workItem from="1748207426465" duration="28000" />
       <workItem from="1752864659592" duration="1029000" />
-      <workItem from="1758226202192" duration="234000" />
+      <workItem from="1758226202192" duration="318000" />
+      <workItem from="1759350649981" duration="13000" />
+      <workItem from="1775681354055" duration="594000" />
+      <workItem from="1797197346770" duration="2100000" />
     </task>
     <task id="LOCAL-00001" summary="Early commit">
       <created>1634936601118</created>
@@ -459,7 +595,23 @@
       <option name="project" value="LOCAL" />
       <updated>1747771862960</updated>
     </task>
-    <option name="localTasksCounter" value="43" />
+    <task id="LOCAL-00043" summary="Update versions">
+      <option name="closed" value="true" />
+      <created>1758226487405</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1758226487405</updated>
+    </task>
+    <task id="LOCAL-00044" summary="Update versions">
+      <option name="closed" value="true" />
+      <created>1775681762122</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1775681762122</updated>
+    </task>
+    <option name="localTasksCounter" value="45" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

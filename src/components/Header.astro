@@ -1,0 +1,19 @@
+---
+import { site } from "../site"
+
+interface Props {
+  heading?: string
+}
+const { heading = site.strapline } = Astro.props
+---
+
+<header class="site-header">
+  <div class="site-header__inner">
+    {" "}
+    <a href="/" class="site-header__home">
+      <img src="/images/t.svg" alt="" width="100" height="100" class="site-header__logo" />
+      <span class="site-header__name">{site.name}</span>
+    </a>
+    <h1 class="site-header__heading">{heading}</h1>
+  </div>
+</header>

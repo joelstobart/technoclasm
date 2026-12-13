@@ -1,0 +1,129 @@
+---
+import Layout from "../layouts/Layout.astro"
+import Section from "../components/Section.astro"
+import Banner from "../components/Banner.astro"
+import Approach from "../components/Approach.astro"
+import Offers from "../components/Offers.astro"
+import Facts from "../components/Facts.astro"
+import Contact from "../components/Contact.astro"
+import flowers from "../assets/images/flowers.webp"
+import flowerYellow from "../assets/images/flower_yellow.webp"
+import { site } from "../site"
+
+const org = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  name: "Technoclasm Limited",
+  url: site.url,
+  logo: `${site.url}/images/t.svg`,
+  email: site.email,
+  areaServed: "GB",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: site.address.street,
+    addressLocality: site.address.locality,
+    postalCode: site.address.postcode,
+    addressCountry: "GB",
+  },
+}
+
+const offers = [
+  {
+    title: "Transformation architecture",
+    text: "Target architectures and practical roadmaps that connect strategy to delivery, so change arrives in steps the organisation can absorb.",
+    href: "/digital-transformation",
+  },
+  {
+    title: "Service design and delivery",
+    text: "Services designed and built to the GDS Service Standard, from discovery through to live.",
+    href: "/service-design",
+  },
+  {
+    title: "Technical leadership",
+    text: "Architects and tech leads who join your teams, take ownership of hard delivery and leave them stronger.",
+  },
+]
+
+const facts = [
+  { figure: "5 of 5", text: "services taken through GDS Service Standard assessments, all passed" },
+  { figure: "40+", text: "people on a national programme we architected end to end" },
+  { figure: "1", text: "software company co-founded, grown and taken through acquisition" },
+]
+---
+
+<Layout heading="Difficult change, done well">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(org)} />
+  <Section kicker="Who we are" title="A boutique transformation consultancy">
+    <p class="lead">
+      We work on the services where getting it wrong matters: where policy, legacy systems,
+      operational teams and public scrutiny all meet.
+    </p>
+    <p>
+      Every Technoclasm consultant is an expert practitioner. You work directly with the people
+      doing the thinking, from the first conversation through to delivery. We bring architecture,
+      service design and delivery leadership together, because transformation fails in the gaps
+      between them.
+    </p>
+  </Section>
+
+  <Section kicker="What we do" title="Three ways we help">
+    <Offers items={offers} />
+  </Section>
+
+  <Banner src={flowerYellow} />
+
+  <Section kicker="Track record" title="Proven where the stakes are high">
+    <p>
+      Much of our recent work is in UK central government, on services that decide real outcomes for
+      real people. We have delivered legislative change against fixed national deadlines, reported
+      progress to senior leadership, and modernised long-standing systems while they stayed in use.
+    </p>
+    <Facts items={facts} />
+  </Section>
+
+  <Section kicker="How we work" title="Useful from day one">
+    <p>
+      We listen, understand, then act. You will see us working on your problem from the first day,
+      not just planning to.
+    </p>
+    <Approach />
+  </Section>
+
+  <Banner src={flowers} position="center 30%" />
+
+  <Section kicker="Who you will work with" title="The team you meet is the team you get">
+    <p>
+      The people who scope your work are the people who do it. Our consultants are architects,
+      technical leads and service designers with decades of experience between them. They have
+      architected national public sector programmes, owned the technical delivery of high-profile
+      policy changes, and led services through GDS assessments.
+    </p>
+    <p>
+      We bring private sector experience too. We have led transformation for a national franchise
+      business and a private-equity-backed brand protection firm, and taken a software company
+      through to acquisition, so we understand commercial pressure as well as public accountability.
+      We scale each team to the work, drawing on specialists we have worked with and trust, and we
+      can provide security-cleared consultants.
+    </p>
+  </Section>
+
+  <Section kicker="How we run the business" title="Principles we hold ourselves to">
+    <ul>
+      <li>
+        <strong>Honest advice.</strong> We say when something will not work, including when that
+        means less work for us.
+      </li>
+      <li>
+        <strong>Fair pay.</strong> Everyone who works with us is paid at least the real living wage,
+        and we charge a fair professional rate to keep it that way.
+      </li>
+      <li>
+        <strong>Rooted in Exeter.</strong> We are based on the Quay and support local charities,
+        businesses and community projects.
+      </li>
+    </ul>
+    <p>Technoclasm is available to public sector buyers through G-Cloud.</p>
+  </Section>
+
+  <Contact />
+</Layout>

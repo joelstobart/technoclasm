@@ -1,0 +1,15 @@
+---
+import { site } from "../site"
+import Layout from "../layouts/Layout.astro"
+import Section from "../components/Section.astro"
+---
+
+<Layout title="Page not found" heading="Page not found">
+  <Section title="We could not find that page">
+    <p>If you typed the web address, check it is correct.</p>
+    <p>
+      You can <a href="/">go to the home page</a> or <a href={`mailto:${site.email}`}>email us</a>{" "}
+      if you were looking for something specific.
+    </p>
+  </Section>
+</Layout>

@@ -1,0 +1,39 @@
+---
+import establishment from "../assets/icons/establishment.svg?url"
+import architecture from "../assets/icons/architecture.svg?url"
+import development from "../assets/icons/development.svg?url"
+import reproduction from "../assets/icons/reproduction.svg?url"
+
+const stages = [
+  {
+    icon: establishment,
+    title: "Listen",
+    text: "Like forward deployed engineers: embedded alongside the people who use and run your service.",
+  },
+  {
+    icon: architecture,
+    title: "Understand",
+    text: "Like architects: seeing how policy, data and systems connect, and where the risk sits.",
+  },
+  {
+    icon: development,
+    title: "Act",
+    text: "Like a delivery team: shipping working software in short iterations.",
+  },
+  {
+    icon: reproduction,
+    title: "Hand over",
+    text: "Leaving the knowledge and skills with your people, so the service keeps growing without us.",
+  },
+]
+---
+
+<ul class="approach">
+  {stages.map((s) => (
+    <li>
+      <img src={s.icon} alt="" width="160" height="160" loading="lazy" />
+      <h3>{s.title}</h3>
+      <p>{s.text}</p>
+    </li>
+  ))}
+</ul>

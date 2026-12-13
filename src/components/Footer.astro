@@ -1,0 +1,34 @@
+---
+import { site, nav } from "../site"
+const year = new Date().getFullYear()
+---
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <nav aria-label="Site">
+      <ul>
+        {nav.map((item) => (
+          <li>
+            {" "}
+            <a href={item.href}>{item.label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+    <div class="site-footer__office">
+      <h2>{site.address.locality}</h2>
+      <address>
+        {site.address.street}
+        <br />
+        {site.address.locality}, {site.address.postcode}
+      </address>
+      <p>
+        {" "}
+        <a href={`mailto:${site.email}`}>{site.email}</a>
+      </p>
+    </div>
+  </div>
+  <p class="site-footer__legal">
+    © {year} Technoclasm Limited · <a href="/modern-slavery">Modern slavery statement</a>
+  </p>
+</footer>

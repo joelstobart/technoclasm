@@ -1,0 +1,74 @@
+---
+import Layout from "../layouts/Layout.astro"
+import Section from "../components/Section.astro"
+import Banner from "../components/Banner.astro"
+import Contact from "../components/Contact.astro"
+import flowers from "../assets/images/flowers.webp"
+---
+
+<Layout
+  title="Digital transformation"
+  heading="Digital transformation"
+  description="Transformation architecture and delivery leadership for complex services: legacy exit, legislative change and programmes caught between policy and technology."
+>
+  <Section kicker="Our view" title="Transformation is more than technology">
+    <p class="lead">
+      A new system rarely transforms anything on its own. Change sticks when the service, the
+      policy, the operational process and the technology move together.
+    </p>
+    <p>
+      We look at the whole service, not just the screens: the policy behind it, the people who run
+      it, and the data and processes downstream that quietly depend on it. That is where most
+      transformation risk hides, and where we spend our attention.
+    </p>
+  </Section>
+
+  <Section kicker="When to call us" title="Situations we know well">
+    <ul>
+      <li>
+        <strong>Leaving a legacy system</strong> that the whole organisation still depends on, and
+        nobody fully understands.
+      </li>
+      <li>
+        <strong>Delivering policy or legislative change</strong> against a fixed date, where errors
+        have real consequences for people.
+      </li>
+      <li>
+        <strong>A programme that has stalled</strong> between policy, product and technology, with
+        each team waiting on the others.
+      </li>
+      <li>
+        <strong>Joining up services across organisational boundaries</strong>, where data has to
+        flow reliably between systems owned by different bodies.
+      </li>
+    </ul>
+  </Section>
+
+  <Banner src={flowers} position="center 60%" />
+
+  <Section kicker="How an engagement runs" title="Listen, understand, act, hand over">
+    <ol class="steps">
+      <li>
+        <strong>Listen</strong>
+        We embed with the people who use and run the service, in their offices and on their systems,
+        and read the policy behind it. We start on real problems straight away.
+      </li>
+      <li>
+        <strong>Understand</strong>
+        We trace where the data really goes and what depends on it, then set out an architecture and
+        a delivery path you can fund, staff and govern, with the trade-offs stated plainly.
+      </li>
+      <li>
+        <strong>Act</strong>
+        We lead or join your teams to build it, in short iterations, measuring what changes.
+      </li>
+      <li>
+        <strong>Hand over</strong>
+        We leave documentation, decisions and skills with your people, so the service keeps
+        improving after we have gone.
+      </li>
+    </ol>
+  </Section>
+
+  <Contact title="Talk to us about your programme" />
+</Layout>

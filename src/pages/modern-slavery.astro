@@ -1,0 +1,65 @@
+---
+import Layout from "../layouts/Layout.astro"
+import Section from "../components/Section.astro"
+import { site } from "../site"
+---
+
+<Layout
+  title="Modern slavery statement"
+  heading="Modern slavery statement"
+  description="Technoclasm's commitment to preventing slavery and human trafficking in our business and supply chains."
+>
+  <Section title="Our commitment">
+    <p>
+      At Technoclasm we conduct our business with integrity, transparency and fairness. We are
+      committed to preventing slavery and human trafficking in our business and our supply chains.
+    </p>
+    <p>
+      We buy goods and services sustainably and ethically, in line with our values and with relevant
+      law and policy, including the Modern Slavery Act 2015. We do not accept slavery or human
+      trafficking in our business, and we will not work with suppliers who do not share that
+      commitment.
+    </p>
+  </Section>
+
+  <Section title="Our business and supply chains">
+    <p>
+      Our supply chains include people and companies who provide services to our clients, and those
+      who provide goods and services to us. For example, we engage technical specialists and
+      consultancies on behalf of clients. Goods and services we buy include banking, office and
+      building services, travel, IT hardware and IT services.
+    </p>
+  </Section>
+
+  <Section title="What we have done">
+    <ul>
+      <li>
+        Reviewed our approach against the UK Government guidance on transparency in supply chains
+        and on modern slavery statements.
+      </li>
+      <li>
+        Assessed the risk of slavery and human trafficking in our business and supply chains, and
+        sent a risk questionnaire to selected suppliers.
+      </li>
+      <li>
+        Updated how we take on new suppliers, so the questionnaire is sent to new or prospective
+        suppliers where appropriate.
+      </li>
+      <li>
+        Reviewed our Anti-slavery Policy. It names our Managing Director as the Anti-slavery
+        Compliance Officer, with overall responsibility for the policy.
+      </li>
+      <li>
+        Arranged anti-slavery and human trafficking training for people who deal directly with
+        suppliers.
+      </li>
+    </ul>
+  </Section>
+
+  <Section title="Contact us">
+    <p>
+      To see our Anti-slavery Policy, or to raise a concern, email{" "}
+      <a href={`mailto:${site.email}`}>{site.email}</a>.
+    </p>
+  </Section>
+</Layout>

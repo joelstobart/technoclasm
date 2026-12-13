@@ -1,0 +1,54 @@
+---
+import Layout from "../layouts/Layout.astro"
+import Section from "../components/Section.astro"
+import Banner from "../components/Banner.astro"
+import Contact from "../components/Contact.astro"
+import flowerYellow from "../assets/images/flower_yellow.webp"
+---
+
+<Layout
+  title="Service design"
+  heading="Service design"
+  description="Public services designed and built to the GDS Service Standard, from discovery to live. Five services taken through assessment, all passed."
+>
+  <Section kicker="Our view" title="Services that work for the people who use them">
+    <p class="lead">
+      Good service design starts with what people are trying to do, not with the shape of the
+      organisation or its existing systems.
+    </p>
+    <p>
+      We bring architecture and delivery experience into service design, so what gets designed can
+      be built, run and changed. We work with multidisciplinary teams through discovery, alpha, beta
+      and live.
+    </p>
+  </Section>
+
+  <Banner src={flowerYellow} />
+
+  <Section kicker="The GDS Service Standard" title="Five assessments, five passes">
+    <p>
+      We have taken five government services through Service Standard assessments and passed every
+      one. We use the{" "}
+      <a href="https://www.gov.uk/service-manual/service-standard">Service Standard</a> as a
+      practical guide rather than a checklist, and we help teams prepare for assessment from the
+      start, not the week before. In practice that means:
+    </p>
+    <ul>
+      <li>understanding users and their needs through regular research</li>
+      <li>solving a whole problem for users, across channels and organisations</li>
+      <li>making the service simple to use and accessible to everyone</li>
+      <li>iterating and improving often, with a team empowered to make decisions</li>
+      <li>choosing technology that fits, working in the open and using open standards</li>
+      <li>operating a reliable service and measuring whether it works</li>
+    </ul>
+    <p>
+      We balance the standard against real-world needs: policy deadlines, legacy data, budgets and
+      the operational teams who will run the service day to day.
+    </p>
+  </Section>
+
+  <Contact
+    title="Preparing for an assessment?"
+    text="The earlier we are involved, the easier the assessment. Tell us where your service is now and when you are due to be assessed."
+  />
+</Layout>

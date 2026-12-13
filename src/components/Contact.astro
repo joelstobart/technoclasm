@@ -1,0 +1,23 @@
+---
+import { site } from "../site"
+
+interface Props {
+  title?: string
+  text?: string
+}
+const {
+  title = "Start a conversation",
+  text = "Tell us what you are trying to change and what is in the way. We will tell you honestly whether we can help.",
+} = Astro.props
+---
+
+<section class="contact">
+  <div class="contact__inner">
+    <h2>{title}</h2>
+    <p>{text}</p>
+    <p class="contact__email">
+      {" "}
+      <a href={`mailto:${site.email}`}>{site.email}</a>
+    </p>
+  </div>
+</section>
