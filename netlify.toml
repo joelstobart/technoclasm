@@ -4,6 +4,7 @@
 
 [build.environment]
   NODE_VERSION = "24"
+  NETLIFY_SKIP_GATSBY_BUILD_PLUGIN = "true"
 
 # The GDS service design page was a duplicate of the home page.
 # Its content now lives on /service-design.
