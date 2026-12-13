@@ -112,10 +112,20 @@ main:focus {
 
 /* Header */
 
+/* The spacers scroll away while the header sticks, so the tall
+   black band collapses to just the header as you scroll. */
+.header-spacer {
+  height: 2rem;
+  background: var(--black);
+}
+
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
   background: var(--black);
   color: var(--white);
-  padding: 2rem var(--gutter) 2rem;
+  padding: 1rem var(--gutter);
 }
 
 .site-header__inner {
@@ -156,11 +166,11 @@ main:focus {
 }
 
 @media (min-width: 550px) {
+  .header-spacer {
+    height: 7rem;
+  }
   .site-header {
-    position: sticky;
-    top: 0;
-    z-index: 999;
-    padding-block: 4rem 4rem;
+    padding: 1.5rem var(--gutter) 2rem;
   }
   .site-header__logo {
     width: 100px;
